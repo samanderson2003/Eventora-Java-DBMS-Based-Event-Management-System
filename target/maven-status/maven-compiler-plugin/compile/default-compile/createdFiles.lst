@@ -1,0 +1,14 @@
+GetMyRegistrationsServlet.class
+LogoutServlet.class
+GetAllRegistrationsServlet.class
+LoginServlet.class
+GetRegistrationsServlet.class
+RegisterServlet.class
+SimpleLoginServlet.class
+GenerateQRServlet.class
+DatabaseConnection.class
+CreateEventServlet.class
+ApproveEventServlet.class
+RegisterEventServlet.class
+ManageUsersServlet.class
+GetEventsServlet.class
